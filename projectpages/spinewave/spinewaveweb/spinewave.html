@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinewave</title>
+
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" id="switchmode" href="spinestyle.css">
+    <link rel="stylesheet" type="text/css" href="slick/slick.css"/>
+    
+</head>
+<body>
+    <div class="master-header">
+        <div class="header-nav">
+            <ul>
+                <li class="navi"  onclick="scrollToHome()">HOME</li>
+                <li class="navi"  onclick="scrollToAbout()">ABOUT</li>
+                <li class="navi"  onclick="scrollToGallery()">GALLERY</li>
+                <li class="navi"  onclick="scrollToPrices()">PRICES</li>
+                <li class="navi"  onclick="scrollToContact()">CONTACT US</li>
+            </ul>
+        </div>
+        <div class="header-signup">
+            <div class="signup">SIGN UP</div>
+        </div>
+    </div>
+    <div class="master-hero">
+        <div class="hero-container">
+            <img src="components/hero-logo.svg" alt="herologo">
+            <p>背筋が寒くなるようなリバリーを作る。</p>
+        </div>
+        <div class="hero-nonfi-right">
+            <img src="components/right-nonfi.svg" alt="">
+        </div>
+        <div class="hero-nonfi-left">
+            <img src="components/left-nonfi.svg" alt="">
+        </div>
+    </div>
+    <div class="rx7-section">
+
+            <div class="rx7">
+                <img src="components/RX7.svg" alt="">
+            </div>
+            <div class="ground">
+                <img src="components/rx7arrow.svg" alt="">
+            </div>
+        
+    </div>
+    <div class="checkit">
+        <div class="checkitmid">
+            <img src="components/Check out our stuff.svg" alt="">
+        </div>
+    </div>
+    <div class="master-gallerywindow" id="gallerysection">
+            <div class="gallerywindow">
+            <div class="img-box">
+				<img src="gallery/spinewavecardesign-1.jpg" class="active-img">
+			</div>
+                <div class="button-box">
+                    <button class="button" onclick="back()"><</button>
+                    <button class="button" onclick="next()">></button>
+                </div>
+                <a class="funny" href="https://youtu.be/OVh0bMNSFss">drift music</a>
+        </div>
+    </div>
+    <div class="aboutus" id="aboutsection">
+        <div class="bigabout">
+                <div class="about">
+                    <div class="arrow">
+                        <img src="components/arrow down.svg" alt="">
+                    </div>
+
+                    <div class="readmetxt">
+                        <img src="components/readme.svg" alt="">
+                        <div class="text">
+                           <p>Hey there, yes you!
+                                </p>
+                            <p>SPINEwave is the name of our little team of four. We design car liveries for big car events, like formula drift or for anyone who requests a design.
+                                </p>
+                            <p>We have been on this field for around
+                            3 years now. So we know what we are doing.
+                            If you would like to commission a livery, or a sticker design. You can do that down below with the help of the HIRE button.
+                            </p>
+                            <p>Godspeed.
+                                </p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="sticker-group">
+                    <div class="sticker-row1">
+                        <div class="fastaf">
+                            <img src="components/stickers/fastaf.svg" alt="">
+                        </div>
+
+                        <div class="star">
+                            <img src="components/stickers/Frame-1.svg" alt="">    
+                        </div>
+                    </div>
+                    <div class="sticker-row2">
+                        <div class="spine"> 
+                            <img src="components/stickers/SPINE.svg" alt="">
+                        </div>
+
+                        <div class="fallingstar">
+                            <img src="components/stickers/Frame-2.svg" alt="">    
+                        </div>
+                    </div>
+                    <div class="sticker-row3">
+                        <div class="spikey">
+                            <img src="components/stickers/Frame.svg" alt="">    
+                        </div>
+
+                        <div class="spinewave">
+                            <img src="components/stickers/OGspinewave.svg" alt="">    
+                        </div>
+                    </div>
+                </div>
+    </div>
+    <div class="chilly">
+        <div class="chills">
+            <img src="components/sendchills.svg" alt="">    
+        </div>
+
+        <div class="inertia"> 
+            <img src="components/stickers/inertia.svg" alt="">
+        </div>
+    </div> 
+    <div class="largerx7lol">
+        <div class="bigcar">
+            <img src="components/bigcar.svg" alt="">
+        </div>
+    </div>
+    <div class="customerwords">
+        <img src="components/customerwords..svg" alt="">
+    </div>
+    <div class="review-grid-box">
+        <div class="rev-grid">
+            <div class="rev review1"> 
+                <img src="components/reviewwindow.svg" alt="">
+                <div class="comment">
+                    <p>“I cannot stop ordering these stickers. I'm sticking them everywhere. My dash is already full of them.”
+                    </p>
+                    <p>-Filian</p>
+
+                </div>
+            </div>
+            <div class="rev review2">
+                <img src="components/reviewwindow.svg" alt="">
+                <div class="comment">
+                    <p>“These fellas created an awesome design for our project car, with style like this, we are sure to win our next race.”
+                    </p>
+                    <p>-RedSun Brothers</p>
+                </div>
+            </div>
+            <div class="rev review3">
+                <img src="components/reviewwindow.svg" alt="">
+                <div class="comment">
+                    <p>“OH SHEESH, these liveries are unequivocally bussin. Keep up the good work.”
+                    </p>
+                    <p>-Tyler</p>
+
+                </div>
+            </div>
+        </div>
+    </div> 
+    <div class="empty-space">
+        <div class="empty-space-logo">
+            <img src="components/stickers/emptyspacesticker.svg" alt="">
+        </div>
+    </div>
+    <div class="hire-section" id="hiresection">
+        <div class="sticker-window-box">
+            <div class="stickerwindow">
+                <img src="components/stickers/stickerwindow.svg" alt="">
+            </div>
+            <button class="buttonforsticker">
+                <img src="components/stickers/stickerstext.svg" alt="">
+            </button>
+        </div>
+        <div class="hire-window-box">
+            <div class="hirewindow">
+                <img src="components/stickers/hirewindow.svg" alt="">
+            </div>
+            <button class="buttonforhire">
+                <img src="components/stickers/HIRE US text.svg" alt="">
+            </button>
+        </div>
+    </div>
+    <div class="master-footer" id="footersec">
+        <div class="header-nav">
+            <ul>
+                <li class="navi"  onclick="scrollToHome()">HOME</li>
+                <li class="navi">INSTAGRAM</li>
+                <li class="navi">TWITTER</li>
+                <li class="navi">DISCORD</li>
+                <li class="navi">LINKEDIN</li>
+                <li class="navi">E-MAIL</li>
+            </ul>
+    </div>
+<script src="./gsap-member/minified/gsap.min.js"></script>
+<script src="./gsap-member/minified/ScrollTrigger.min.js"></script>
+<script src="./smooth-scrollbar-8.8.1/dist/smooth-scrollbar.js"></script>
+<script src="./gsap-member/minified/ScrollToPlugin.min.js"></script>
+<script src="./splide-4.1.3/dist/js/splide.min.js"></script>
+<script src="jquery-3.6.3.min.js"></script>
+<script src="spinescript.js"></script>
+</body>
+</html> 
